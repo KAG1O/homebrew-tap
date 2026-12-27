@@ -1,6 +1,6 @@
 cask "dynamicbar" do
   version "1.2.1"
-  sha256 "a9b4917352ad76f94da15ada8bd333d07ee1dc9d700ddf8bf11b27e08c1750cd"
+  sha256 "93357155cdc1ef9d15527a2e69227919b70d074b6ab27ff4eac813b5fb664df3"
 
   url "https://github.com/KAG1O/DynamicBar/releases/download/v#{version}/DynamicBar.dmg"
   name "DynamicBar"
